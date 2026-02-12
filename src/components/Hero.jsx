@@ -3,7 +3,7 @@ import { motion, AnimatePresence } from 'framer-motion';
 import { ArrowRight, ChevronRight, FileText } from 'lucide-react';
 
 const Hero = () => {
-  const titles = ["Lead Consultant", "Senior Cloud Architect", "Systems Integration Consultant", "DevOps & SRE Leader", "Defence & Regulated Sectors Specialist"];
+  const titles = ["Principal Systems Architect", "Silicon-to-Cloud Infrastructure Lead", "Hardware-Software Orchestration Expert", "Mission-Critical Reliability (SRE) Lead", "Sovereign Capability & Regulated Industry Specialist", "API & Middleware Architect | Hardware Abstraction Expert", "Embedded Systems & RTL Engineer", ];
   const [titleIndex, setTitleIndex] = useState(0);
 
   useEffect(() => {
@@ -81,9 +81,7 @@ const Hero = () => {
           </div>
 
           <p className="text-gray-300 text-lg leading-relaxed max-w-xl">
-          Lead Consultant, Senior Cloud Architect & Senior Infrastructure Engineer (AWS & Azure).
-          Empowering organisations with secure, scalable cloud architectures — from platform build to Day‑2 operations. 
-          Delivering high-value B2B contracts for Defence, Government, and Regulated Industries through <strong>NovaStack Technologies</strong>.
+          I architect the entire data journey. Whether it’s designing low-latency FPGA signal chains for Defence or migrating legacy healthcare systems to secure, automated cloud platforms (AWS & Azure), I deliver 99.9%+ reliability for mission-critical infrastructure. Through NovaStack, I provide the "Silicon-to-Cloud" expertise required by modern scale-ups and regulated industries.
           </p>
 
           <div className="flex flex-wrap gap-4 pt-4">

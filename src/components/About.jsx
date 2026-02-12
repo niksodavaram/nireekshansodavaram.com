@@ -64,14 +64,21 @@ const About = () => {
     }
   };
 
-  const coreStrengths = [
-    "Complex system design (AWS, Azure, multi-cloud)",
-    "DevOps/DevSecOps/SRE Leadership",
-    "Security-first compliance (CDR, ISM, PSFP)",
-    "Cloud infrastructure engineering (AWS & Azure, Kubernetes, networking, identity, observability)",
-    "Systems & API integration (Terraform/IaC, microservices, OpenAPI 3.0, FPGA/IoT, RTI DDS, Kafka/event streaming)",
-    "Team mentoring & capability uplift"
+const coreStrengths = [
+    "Silicon-to-Cloud Orchestration (FPGA RTL, SDR Signal Chains, Vitis HLS, AWS F1 Acceleration)",
+    "Mission-Critical Middleware & Distributed Systems (RTI DDS, Kafka, gRPC, Event-Driven Architecture)",
+    "Full-Stack API & Backend Architecture (Secure Microservices, Apollo/BFF, REST, gRPC)",
+    "Polyglot Database Strategy (RDBMS, Unstructured NoSQL, and High-Velocity Time-Series Data)",
+    "Hardware Abstraction & API Design (Stashing complex FPGA/IoT logic behind modern software interfaces)",
+    "OODA Loop & Common Operating Picture (COP) Design for Defence, Fintech & MedTech",
+    "Sovereign Cloud & Infrastructure Engineering (Private OpenStack, AWS, Azure, Kubernetes, Terraform/IaC)",
+    "Automated QA & Parity Testing (Java/Selenium, TypeScript, BDD-Gherkins for hardware-software validation)",
+    "Business-Technical Liaison (Certified Scrum Master, BPMN process mapping, translating physics to business value)",
+    "Security-First Compliance & DevSecOps (NV1 Cleared, ACCC/CDR, ISM, PSPF, Zero-Trust Frameworks)",
+    "Automated R&D Velocity (Bazel Mono-repos, Jenkins/GitLab CI/CD, UVM/cocotb Verification)",
+    "Technical Design Authority & Mentorship (Strategic Advisory for C-suite & Scale-up Founders)"
   ];
+
 
   return (
     <section id="about" className="section-padding bg-white overflow-hidden">
@@ -88,16 +95,19 @@ const About = () => {
             <div className="mb-6">
               <span className="text-accent font-bold tracking-wider uppercase text-sm">About Me</span>
               <h2 className="text-4xl font-bold font-heading mt-2 text-neutral-900">
-                Strategic Technology Leadership for Mission-Critical Systems
+                Strategic Systems Leadership: From Silicon to Cloud
               </h2>
             </div>
             
             <div className="space-y-6 text-lg text-neutral-600 leading-relaxed">
               <p>
-                With <span className="font-semibold text-neutral-900">15+ years of experience</span> in complex system design and delivery, I operate as a Lead Consultant and Trusted Advisor to C-suite and Senior stakeholders. My expertise lies in connecting the dots in fast‑moving fragmented environments – taking incomplete or scattered information, shaping a clear end‑to‑end architecture, and then leading the technical execution to deliver robust solutions on time.
+                With <span className="font-semibold text-neutral-900">15+ years of experience</span> in high-stakes system design and delivery, I serve as a <span className="font-semibold text-neutral-900">Lead Consultant and Technical Design Authority</span> for the most demanding environments. My expertise lies in bridging the "Innovation Gap"—taking fragmented sensor data and complex hardware constraints and transforming them into a unified <span className="font-semibold text-neutral-900">Common Operating Picture (COP)</span> for C-suite and Senior stakeholders.
               </p>
               <p>
-                Through <span className="font-semibold text-neutral-900">NovaStack Technologies</span> (My Australian consulting company), I take on B2B contract engagements, helping Defence, Government, and other regulated organisations modernise their AWS and Azure platforms while maintaining strong security and compliance standards.
+                I specalise in the <span className="font-semibold text-neutral-900">OODAP Loop</span> (Observe, Orient, Decide and Act) of modern systems. By "stashing complex FPGA logic and RTL signal chains behind robust <span className="font-semibold text-neutral-900">gRPC/REST API Gateways</span>, I deliver seamless hardware-software integration that allows mission-critical software to move at the speed of the cloud without the friction of the physcial edge"
+              </p>
+              <p>
+                Through <span className="font-semibold text-neutral-900">NovaStack Technologies</span> (My Australian consulting company), I lead B2B contract engagements for Defence, Fintech, Healthcare and other regulated industries. I don't just "moderanise" platforms; I architect sovereign Silicon-to-Cloud data paths using RTI DDS, Kafka, abd AWS/Azure/Private (Openstack) Cloud-—ensuring 99.9%+ reliability and strict compliance in NV1-cleared environments.
               </p>
             </div>
 
@@ -161,7 +171,7 @@ const About = () => {
                   <Award size={24} />
                 </div>
                 <h3 className="text-xl font-bold text-neutral-900 mb-2">Education</h3>
-                <p className="text-neutral-600">PhD in Computer Science<br/>and Engineering</p>
+                <p className="text-neutral-600">PhD in Electronics & Computer Science<br/>and Engineering</p>
               </div>
             </div>
 
