@@ -1,5 +1,6 @@
 import React, { Suspense, lazy } from 'react';
 import { BrowserRouter as Router, Routes, Route } from 'react-router-dom';
+import { Analytics } from '@vercel/analytics/react';
 import Navigation from './components/Navigation';
 import Home from './components/Home';
 import Footer from './components/Footer';
@@ -92,6 +93,7 @@ function App() {
           </main>
           <Footer />
           <Toaster />
+          <Analytics />
         </div>
       </Router>
     </AdminProvider>
